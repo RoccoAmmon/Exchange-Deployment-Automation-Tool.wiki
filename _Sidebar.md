@@ -14,4 +14,4 @@
 
 ---
 
-**Version**: 1.0 | [GitHub](https://github.com/RoccoAmmon/Exchange-Deployment-Automation-Tool) | [README](https://github.com/RoccoAmmon/Exchange-Deployment-Automation-Tool#readme)
+**Version**: 1.3 | [GitHub](https://github.com/RoccoAmmon/Exchange-Deployment-Automation-Tool) | [README](https://github.com/RoccoAmmon/Exchange-Deployment-Automation-Tool#readme)

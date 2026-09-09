@@ -163,6 +163,8 @@ Diese Phase wird optional vom Skript durchgeführt.
 # 4. Replikation zu allen DCs
 ```
 
+> **Hinweis (v1.3):** Bei `PrepareAD` wird `/OrganizationName:` nur übergeben, wenn sich der Organisationsname vom bereits vorhandenen unterscheidet. Bei einem Upgrade mit unverändertem Namen entfällt der Parameter – die Warnung „Organisation existiert bereits“ wird vermieden.
+
 **Dauer:** 5-15 Minuten (abhängig von Replikation)
 
 ### Phase 4: DomainPrep

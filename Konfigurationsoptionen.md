@@ -55,9 +55,10 @@ $OrgName = "Contoso"
 
 # Beispiele
 $OrgName = "Acme-Corporation"
-$OrgName = "SVA_System"
 $OrgName = "Contoso"
 ```
+
+> **Hinweis (v1.3):** Bei `PrepareAD` wird `/OrganizationName:` nur dann übergeben, wenn sich der eingegebene Name vom bereits vorhandenen Exchange-Organisationsnamen unterscheidet. Bei einem Upgrade mit unverändertem Namen entfällt der Parameter – die Warnung „Organisation existiert bereits“ wird dadurch vermieden.
 
 ---
 
